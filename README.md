@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-007  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol/a2p-spec  
 **Published:** 2026-07-12  
@@ -31,7 +31,7 @@ PP-A2P™ defines how that proof is requested, presented, verified, and recorded
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Nebulonium, Inc. / HACKERverse and the Proof Economy™ Standards Alliance (PESA).
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Nebulonium, Inc. / HACKERverse and the Proof Economy™ Standards Alliance (PESA).
 
 ---
 
@@ -225,4 +225,4 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
+*Apache License 2.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
