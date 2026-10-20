@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-007 · Agent-to-Agent Proof Protocol™ (PP-A2P™)
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
