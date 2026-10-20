@@ -19,7 +19,7 @@ Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
 
 ## Abstract
 
-This specification defines the Craig Ellrod Agent-to-Agent Proof Protocol™ (PP-A2P™): the trust signaling mechanism by which autonomous agents verify behavioral proof before accepting instructions from, transacting with, or delegating authority to other agents.
+This specification defines the Agent-to-Agent Proof Protocol™ (PP-A2P™): the trust signaling mechanism by which autonomous agents verify behavioral proof before accepting instructions from, transacting with, or delegating authority to other agents.
 
 In the quint economy - where agents transact with agents at machine speed across enterprise systems - trust cannot depend on human review. It must be cryptographic, verifiable, and anchored to an independent public record.
 
@@ -71,7 +71,7 @@ PP-A2P™ fills that vacuum. It defines a lightweight proof handshake that any a
 
 **ProofRegister™ Record** - a permanent anchored record in ProofRegister™ identified by a Proof Record ID (PR-YYYY-NNNNN).
 
-**ProofStamp™ Token** - the certification mark authorization token issued by Craig Ellrod attesting that a product or agent meets Proof Protocol™ certification criteria.
+**ProofStamp™ Token** - the certification mark authorization token issued by Craig Thomas Ellrod attesting that a product or agent meets Proof Protocol™ certification criteria.
 
 **ProofWitness™** - the shadow attestation layer that witnesses agent runtime behavior and assembles ProofBundles for anchoring.
 
@@ -87,7 +87,7 @@ PP-A2P™ defines three trust tiers. The requesting agent declares the minimum t
 |------|------|-------------|
 | T1 | Self-Asserted | Agent presents a signed identity claim. No proof required. Lowest trust. |
 | T2 | Registry-Verified | Agent presents a valid ProofRegister™ Record ID. Requesting agent verifies the record exists and is not revoked. |
-| T3 | Stamp-Certified | Agent presents a valid ProofStamp™ Token. Requesting agent verifies the token against the Craig Ellrod public key. Highest trust. |
+| T3 | Stamp-Certified | Agent presents a valid ProofStamp™ Token. Requesting agent verifies the token against the issuer public key. Highest trust. |
 
 T1 is the SAO tier - self-attesting, institutionally incomplete. T2 and T3 require independent verification. Agents operating in regulated environments or high-stakes workflows should require T3.
 
@@ -145,7 +145,7 @@ Upon receiving a ProofPresentation the requesting agent:
 
 1. Verifies `challenge_response` against `proof.signer_key` and the original `challenge`
 2. If T2 or T3: queries ProofRegister™ at `proof.proofregister_uri` and confirms the record exists, is not revoked, and `root_hash` matches
-3. If T3: verifies `proofstamp_token` against the Craig Ellrod published public key at proofstamp.io
+3. If T3: verifies `proofstamp_token` against the issuer's published public key at proofstamp.io
 4. Records the verification result in its own ProofWitness™ witness log
 
 If verification fails at the required tier the requesting agent must not proceed with the interaction.
@@ -188,7 +188,7 @@ An implementation is conformant with PP-A2P™ if:
 - ProofRequest includes all required fields including `nist_pulse_index` and `challenge`
 - ProofPresentation includes a valid `challenge_response` signed with the agent's key
 - T2 verification queries ProofRegister™ and confirms record existence and root hash match
-- T3 verification confirms ProofStamp™ token against Craig Ellrod public key
+- T3 verification confirms ProofStamp™ token against Craig Thomas Ellrod public key
 - Failed verification at the required tier results in the requesting agent declining to proceed
 
 ---
@@ -219,10 +219,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 11. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
