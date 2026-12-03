@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Status:** Published  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/a2p-spec  
 **Published:** 2026-07-12  
 
@@ -24,7 +24,7 @@ PP-A2P™ defines how that proof is requested, presented, verified, and recorded
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod and the Proof Economy™ Standards Alliance (PESA).
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
