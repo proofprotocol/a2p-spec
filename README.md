@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-007  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/a2p-spec  
 **Published:** 2026-07-12  
@@ -31,7 +31,7 @@ PP-A2P™ defines how that proof is requested, presented, verified, and recorded
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
+This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); earlier releases were released under the Apache License 2.0. You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
@@ -225,4 +225,4 @@ Castle Rock, Colorado
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
+*CC BY 4.0 - Attribution to Craig Thomas Ellrod required.*

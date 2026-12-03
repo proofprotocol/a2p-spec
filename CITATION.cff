@@ -23,5 +23,5 @@ preferred-citation:
   doi: 10.5281/zenodo.21379780
   url: "https://github.com/proofprotocol/a2p-spec"
   license-url: "https://github.com/proofprotocol/a2p-spec/blob/main/LICENSE.md"
-license: Apache-2.0
+license: CC-BY-4.0
 license-url: "LICENSE.md"
